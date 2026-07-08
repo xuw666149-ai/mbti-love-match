@@ -1,0 +1,4610 @@
+[
+    {
+        "id":  "ENFP_01",
+        "type":  "ENFP",
+        "dimension":  "emotion",
+        "question":  "当ENFP伴侣因为被限制或被否定梦想而情绪低落时，你会？",
+        "options":  [
+                        {
+                            "text":  "先靠近陪伴，确认TA现在最需要什么",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达关心，再一起梳理发生了什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "给TA一点时间，等TA主动开口",
+                            "score":  6
+                        },
+                        {
+                            "text":  "觉得情绪会过去，不需要特别处理",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFP_02",
+        "type":  "ENFP",
+        "dimension":  "communication",
+        "question":  "ENFP伴侣想和你认真聊一次关系期待，你的反应是？",
+        "options":  [
+                        {
+                            "text":  "愿意坦诚表达，也认真听TA的需求",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以聊，但希望问题具体一点",
+                            "score":  8
+                        },
+                        {
+                            "text":  "会有点压力，倾向先观察一阵",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得谈太多会让关系变复杂",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFP_03",
+        "type":  "ENFP",
+        "dimension":  "lifestyle",
+        "question":  "ENFP伴侣临时提出周末一起尝试新的安排，因为TA重视新鲜感和情绪回应，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意尝试，并享受共同体验",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以，但希望保留一点个人计划",
+                            "score":  8
+                        },
+                        {
+                            "text":  "需要提前确认细节才安心",
+                            "score":  6
+                        },
+                        {
+                            "text":  "更希望维持原计划，不太想变动",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFP_04",
+        "type":  "ENFP",
+        "dimension":  "values",
+        "question":  "如果ENFP伴侣谈到未来，希望你们能一起探索新可能，你会？",
+        "options":  [
+                        {
+                            "text":  "认真回应，并一起把愿景落到行动",
+                            "score":  10
+                        },
+                        {
+                            "text":  "认可方向，但会先看现实条件",
+                            "score":  8
+                        },
+                        {
+                            "text":  "愿意听，但暂时不想承诺太多",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得未来规划没必要谈得太早",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFP_05",
+        "type":  "ENFP",
+        "dimension":  "conflict",
+        "question":  "你和ENFP伴侣因为被限制或被否定梦想发生争执，你通常会？",
+        "options":  [
+                        {
+                            "text":  "先降温，再明确说出感受和边界",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽量讲道理，寻找可执行方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "先沉默一下，等气氛缓和再说",
+                            "score":  5
+                        },
+                        {
+                            "text":  "直接结束讨论，避免继续冲突",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFP_06",
+        "type":  "ENFP",
+        "dimension":  "emotion",
+        "question":  "ENFP伴侣兴奋地分享一个对TA很重要的想法，你会？",
+        "options":  [
+                        {
+                            "text":  "积极回应，并问TA想怎么实现",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达支持，同时补充现实提醒",
+                            "score":  8
+                        },
+                        {
+                            "text":  "礼貌听完，但不太会表现热情",
+                            "score":  5
+                        },
+                        {
+                            "text":  "马上指出风险，避免TA想太多",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFP_07",
+        "type":  "ENFP",
+        "dimension":  "communication",
+        "question":  "ENFP伴侣希望你更主动表达喜欢和不满，你觉得？",
+        "options":  [
+                        {
+                            "text":  "可以，我愿意把感受说得更清楚",
+                            "score":  10
+                        },
+                        {
+                            "text":  "我会努力，但需要一点练习",
+                            "score":  8
+                        },
+                        {
+                            "text":  "我更习惯用行动表达",
+                            "score":  6
+                        },
+                        {
+                            "text":  "亲密关系不应该要求这么多表达",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFP_08",
+        "type":  "ENFP",
+        "dimension":  "lifestyle",
+        "question":  "面对ENFP伴侣需要的新鲜感和情绪回应，你能接受的关系节奏是？",
+        "options":  [
+                        {
+                            "text":  "亲密和自由都重要，可以灵活协调",
+                            "score":  10
+                        },
+                        {
+                            "text":  "大体接受，但需要固定的个人时间",
+                            "score":  8
+                        },
+                        {
+                            "text":  "希望TA配合我的稳定节奏",
+                            "score":  5
+                        },
+                        {
+                            "text":  "如果节奏差异大，我会很难适应",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFP_09",
+        "type":  "ENFP",
+        "dimension":  "values",
+        "question":  "ENFP伴侣做决定时很看重一起探索新可能，而你有不同意见，你会？",
+        "options":  [
+                        {
+                            "text":  "先理解TA真正重视什么，再说我的理由",
+                            "score":  10
+                        },
+                        {
+                            "text":  "比较利弊，争取找到折中方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "看谁的方案更现实就听谁的",
+                            "score":  6
+                        },
+                        {
+                            "text":  "坚持自己的判断，不想反复讨论",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFP_10",
+        "type":  "ENFP",
+        "dimension":  "conflict",
+        "question":  "ENFP伴侣在冲突后希望复盘关系模式，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意复盘，并确认下次如何做得更好",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以简短复盘，重点放在解决问题",
+                            "score":  8
+                        },
+                        {
+                            "text":  "担心越聊越累，希望点到为止",
+                            "score":  5
+                        },
+                        {
+                            "text":  "过去的事不想再提",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFP_11",
+        "type":  "ENFP",
+        "dimension":  "emotion",
+        "question":  "如果ENFP伴侣需要你在重要时刻站在TA身边，你会？",
+        "options":  [
+                        {
+                            "text":  "主动出现，给TA明确支持",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽力安排时间，并说明我能做什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "如果不影响我的安排就可以",
+                            "score":  5
+                        },
+                        {
+                            "text":  "我更倾向让TA自己处理",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFP_12",
+        "type":  "ENFP",
+        "dimension":  "communication",
+        "question":  "当ENFP伴侣说“我需要你更理解我的关系需求”时，你会？",
+        "options":  [
+                        {
+                            "text":  "请TA具体说出需求，并认真调整",
+                            "score":  10
+                        },
+                        {
+                            "text":  "愿意听，也会说明我的限制",
+                            "score":  8
+                        },
+                        {
+                            "text":  "觉得自己已经做得差不多了",
+                            "score":  5
+                        },
+                        {
+                            "text":  "认为TA对关系要求太高",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFJ_01",
+        "type":  "ENFJ",
+        "dimension":  "emotion",
+        "question":  "当ENFJ伴侣因为付出被忽视而情绪低落时，你会？",
+        "options":  [
+                        {
+                            "text":  "先靠近陪伴，确认TA现在最需要什么",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达关心，再一起梳理发生了什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "给TA一点时间，等TA主动开口",
+                            "score":  6
+                        },
+                        {
+                            "text":  "觉得情绪会过去，不需要特别处理",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFJ_02",
+        "type":  "ENFJ",
+        "dimension":  "communication",
+        "question":  "ENFJ伴侣想和你认真聊一次关系期待，你的反应是？",
+        "options":  [
+                        {
+                            "text":  "愿意坦诚表达，也认真听TA的需求",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以聊，但希望问题具体一点",
+                            "score":  8
+                        },
+                        {
+                            "text":  "会有点压力，倾向先观察一阵",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得谈太多会让关系变复杂",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFJ_03",
+        "type":  "ENFJ",
+        "dimension":  "lifestyle",
+        "question":  "ENFJ伴侣临时提出周末一起尝试新的安排，因为TA重视被肯定和深度连接，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意尝试，并享受共同体验",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以，但希望保留一点个人计划",
+                            "score":  8
+                        },
+                        {
+                            "text":  "需要提前确认细节才安心",
+                            "score":  6
+                        },
+                        {
+                            "text":  "更希望维持原计划，不太想变动",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFJ_04",
+        "type":  "ENFJ",
+        "dimension":  "values",
+        "question":  "如果ENFJ伴侣谈到未来，希望你们能一起照顾关系愿景，你会？",
+        "options":  [
+                        {
+                            "text":  "认真回应，并一起把愿景落到行动",
+                            "score":  10
+                        },
+                        {
+                            "text":  "认可方向，但会先看现实条件",
+                            "score":  8
+                        },
+                        {
+                            "text":  "愿意听，但暂时不想承诺太多",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得未来规划没必要谈得太早",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFJ_05",
+        "type":  "ENFJ",
+        "dimension":  "conflict",
+        "question":  "你和ENFJ伴侣因为付出被忽视发生争执，你通常会？",
+        "options":  [
+                        {
+                            "text":  "先降温，再明确说出感受和边界",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽量讲道理，寻找可执行方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "先沉默一下，等气氛缓和再说",
+                            "score":  5
+                        },
+                        {
+                            "text":  "直接结束讨论，避免继续冲突",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFJ_06",
+        "type":  "ENFJ",
+        "dimension":  "emotion",
+        "question":  "ENFJ伴侣兴奋地分享一个对TA很重要的想法，你会？",
+        "options":  [
+                        {
+                            "text":  "积极回应，并问TA想怎么实现",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达支持，同时补充现实提醒",
+                            "score":  8
+                        },
+                        {
+                            "text":  "礼貌听完，但不太会表现热情",
+                            "score":  5
+                        },
+                        {
+                            "text":  "马上指出风险，避免TA想太多",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFJ_07",
+        "type":  "ENFJ",
+        "dimension":  "communication",
+        "question":  "ENFJ伴侣希望你更主动表达喜欢和不满，你觉得？",
+        "options":  [
+                        {
+                            "text":  "可以，我愿意把感受说得更清楚",
+                            "score":  10
+                        },
+                        {
+                            "text":  "我会努力，但需要一点练习",
+                            "score":  8
+                        },
+                        {
+                            "text":  "我更习惯用行动表达",
+                            "score":  6
+                        },
+                        {
+                            "text":  "亲密关系不应该要求这么多表达",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFJ_08",
+        "type":  "ENFJ",
+        "dimension":  "lifestyle",
+        "question":  "面对ENFJ伴侣需要的被肯定和深度连接，你能接受的关系节奏是？",
+        "options":  [
+                        {
+                            "text":  "亲密和自由都重要，可以灵活协调",
+                            "score":  10
+                        },
+                        {
+                            "text":  "大体接受，但需要固定的个人时间",
+                            "score":  8
+                        },
+                        {
+                            "text":  "希望TA配合我的稳定节奏",
+                            "score":  5
+                        },
+                        {
+                            "text":  "如果节奏差异大，我会很难适应",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFJ_09",
+        "type":  "ENFJ",
+        "dimension":  "values",
+        "question":  "ENFJ伴侣做决定时很看重一起照顾关系愿景，而你有不同意见，你会？",
+        "options":  [
+                        {
+                            "text":  "先理解TA真正重视什么，再说我的理由",
+                            "score":  10
+                        },
+                        {
+                            "text":  "比较利弊，争取找到折中方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "看谁的方案更现实就听谁的",
+                            "score":  6
+                        },
+                        {
+                            "text":  "坚持自己的判断，不想反复讨论",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFJ_10",
+        "type":  "ENFJ",
+        "dimension":  "conflict",
+        "question":  "ENFJ伴侣在冲突后希望复盘关系模式，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意复盘，并确认下次如何做得更好",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以简短复盘，重点放在解决问题",
+                            "score":  8
+                        },
+                        {
+                            "text":  "担心越聊越累，希望点到为止",
+                            "score":  5
+                        },
+                        {
+                            "text":  "过去的事不想再提",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFJ_11",
+        "type":  "ENFJ",
+        "dimension":  "emotion",
+        "question":  "如果ENFJ伴侣需要你在重要时刻站在TA身边，你会？",
+        "options":  [
+                        {
+                            "text":  "主动出现，给TA明确支持",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽力安排时间，并说明我能做什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "如果不影响我的安排就可以",
+                            "score":  5
+                        },
+                        {
+                            "text":  "我更倾向让TA自己处理",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENFJ_12",
+        "type":  "ENFJ",
+        "dimension":  "communication",
+        "question":  "当ENFJ伴侣说“我需要你更理解我的关系需求”时，你会？",
+        "options":  [
+                        {
+                            "text":  "请TA具体说出需求，并认真调整",
+                            "score":  10
+                        },
+                        {
+                            "text":  "愿意听，也会说明我的限制",
+                            "score":  8
+                        },
+                        {
+                            "text":  "觉得自己已经做得差不多了",
+                            "score":  5
+                        },
+                        {
+                            "text":  "认为TA对关系要求太高",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTP_01",
+        "type":  "ENTP",
+        "dimension":  "emotion",
+        "question":  "当ENTP伴侣因为关系变得无聊或僵硬而情绪低落时，你会？",
+        "options":  [
+                        {
+                            "text":  "先靠近陪伴，确认TA现在最需要什么",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达关心，再一起梳理发生了什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "给TA一点时间，等TA主动开口",
+                            "score":  6
+                        },
+                        {
+                            "text":  "觉得情绪会过去，不需要特别处理",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTP_02",
+        "type":  "ENTP",
+        "dimension":  "communication",
+        "question":  "ENTP伴侣想和你认真聊一次关系期待，你的反应是？",
+        "options":  [
+                        {
+                            "text":  "愿意坦诚表达，也认真听TA的需求",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以聊，但希望问题具体一点",
+                            "score":  8
+                        },
+                        {
+                            "text":  "会有点压力，倾向先观察一阵",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得谈太多会让关系变复杂",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTP_03",
+        "type":  "ENTP",
+        "dimension":  "lifestyle",
+        "question":  "ENTP伴侣临时提出周末一起尝试新的安排，因为TA重视思想碰撞和自由表达，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意尝试，并享受共同体验",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以，但希望保留一点个人计划",
+                            "score":  8
+                        },
+                        {
+                            "text":  "需要提前确认细节才安心",
+                            "score":  6
+                        },
+                        {
+                            "text":  "更希望维持原计划，不太想变动",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTP_04",
+        "type":  "ENTP",
+        "dimension":  "values",
+        "question":  "如果ENTP伴侣谈到未来，希望你们能把差异聊成灵感，你会？",
+        "options":  [
+                        {
+                            "text":  "认真回应，并一起把愿景落到行动",
+                            "score":  10
+                        },
+                        {
+                            "text":  "认可方向，但会先看现实条件",
+                            "score":  8
+                        },
+                        {
+                            "text":  "愿意听，但暂时不想承诺太多",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得未来规划没必要谈得太早",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTP_05",
+        "type":  "ENTP",
+        "dimension":  "conflict",
+        "question":  "你和ENTP伴侣因为关系变得无聊或僵硬发生争执，你通常会？",
+        "options":  [
+                        {
+                            "text":  "先降温，再明确说出感受和边界",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽量讲道理，寻找可执行方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "先沉默一下，等气氛缓和再说",
+                            "score":  5
+                        },
+                        {
+                            "text":  "直接结束讨论，避免继续冲突",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTP_06",
+        "type":  "ENTP",
+        "dimension":  "emotion",
+        "question":  "ENTP伴侣兴奋地分享一个对TA很重要的想法，你会？",
+        "options":  [
+                        {
+                            "text":  "积极回应，并问TA想怎么实现",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达支持，同时补充现实提醒",
+                            "score":  8
+                        },
+                        {
+                            "text":  "礼貌听完，但不太会表现热情",
+                            "score":  5
+                        },
+                        {
+                            "text":  "马上指出风险，避免TA想太多",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTP_07",
+        "type":  "ENTP",
+        "dimension":  "communication",
+        "question":  "ENTP伴侣希望你更主动表达喜欢和不满，你觉得？",
+        "options":  [
+                        {
+                            "text":  "可以，我愿意把感受说得更清楚",
+                            "score":  10
+                        },
+                        {
+                            "text":  "我会努力，但需要一点练习",
+                            "score":  8
+                        },
+                        {
+                            "text":  "我更习惯用行动表达",
+                            "score":  6
+                        },
+                        {
+                            "text":  "亲密关系不应该要求这么多表达",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTP_08",
+        "type":  "ENTP",
+        "dimension":  "lifestyle",
+        "question":  "面对ENTP伴侣需要的思想碰撞和自由表达，你能接受的关系节奏是？",
+        "options":  [
+                        {
+                            "text":  "亲密和自由都重要，可以灵活协调",
+                            "score":  10
+                        },
+                        {
+                            "text":  "大体接受，但需要固定的个人时间",
+                            "score":  8
+                        },
+                        {
+                            "text":  "希望TA配合我的稳定节奏",
+                            "score":  5
+                        },
+                        {
+                            "text":  "如果节奏差异大，我会很难适应",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTP_09",
+        "type":  "ENTP",
+        "dimension":  "values",
+        "question":  "ENTP伴侣做决定时很看重把差异聊成灵感，而你有不同意见，你会？",
+        "options":  [
+                        {
+                            "text":  "先理解TA真正重视什么，再说我的理由",
+                            "score":  10
+                        },
+                        {
+                            "text":  "比较利弊，争取找到折中方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "看谁的方案更现实就听谁的",
+                            "score":  6
+                        },
+                        {
+                            "text":  "坚持自己的判断，不想反复讨论",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTP_10",
+        "type":  "ENTP",
+        "dimension":  "conflict",
+        "question":  "ENTP伴侣在冲突后希望复盘关系模式，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意复盘，并确认下次如何做得更好",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以简短复盘，重点放在解决问题",
+                            "score":  8
+                        },
+                        {
+                            "text":  "担心越聊越累，希望点到为止",
+                            "score":  5
+                        },
+                        {
+                            "text":  "过去的事不想再提",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTP_11",
+        "type":  "ENTP",
+        "dimension":  "emotion",
+        "question":  "如果ENTP伴侣需要你在重要时刻站在TA身边，你会？",
+        "options":  [
+                        {
+                            "text":  "主动出现，给TA明确支持",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽力安排时间，并说明我能做什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "如果不影响我的安排就可以",
+                            "score":  5
+                        },
+                        {
+                            "text":  "我更倾向让TA自己处理",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTP_12",
+        "type":  "ENTP",
+        "dimension":  "communication",
+        "question":  "当ENTP伴侣说“我需要你更理解我的关系需求”时，你会？",
+        "options":  [
+                        {
+                            "text":  "请TA具体说出需求，并认真调整",
+                            "score":  10
+                        },
+                        {
+                            "text":  "愿意听，也会说明我的限制",
+                            "score":  8
+                        },
+                        {
+                            "text":  "觉得自己已经做得差不多了",
+                            "score":  5
+                        },
+                        {
+                            "text":  "认为TA对关系要求太高",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTJ_01",
+        "type":  "ENTJ",
+        "dimension":  "emotion",
+        "question":  "当ENTJ伴侣因为拖延逃避责任而情绪低落时，你会？",
+        "options":  [
+                        {
+                            "text":  "先靠近陪伴，确认TA现在最需要什么",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达关心，再一起梳理发生了什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "给TA一点时间，等TA主动开口",
+                            "score":  6
+                        },
+                        {
+                            "text":  "觉得情绪会过去，不需要特别处理",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTJ_02",
+        "type":  "ENTJ",
+        "dimension":  "communication",
+        "question":  "ENTJ伴侣想和你认真聊一次关系期待，你的反应是？",
+        "options":  [
+                        {
+                            "text":  "愿意坦诚表达，也认真听TA的需求",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以聊，但希望问题具体一点",
+                            "score":  8
+                        },
+                        {
+                            "text":  "会有点压力，倾向先观察一阵",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得谈太多会让关系变复杂",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTJ_03",
+        "type":  "ENTJ",
+        "dimension":  "lifestyle",
+        "question":  "ENTJ伴侣临时提出周末一起尝试新的安排，因为TA重视目标一致和高效沟通，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意尝试，并享受共同体验",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以，但希望保留一点个人计划",
+                            "score":  8
+                        },
+                        {
+                            "text":  "需要提前确认细节才安心",
+                            "score":  6
+                        },
+                        {
+                            "text":  "更希望维持原计划，不太想变动",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTJ_04",
+        "type":  "ENTJ",
+        "dimension":  "values",
+        "question":  "如果ENTJ伴侣谈到未来，希望你们能共同推进长期计划，你会？",
+        "options":  [
+                        {
+                            "text":  "认真回应，并一起把愿景落到行动",
+                            "score":  10
+                        },
+                        {
+                            "text":  "认可方向，但会先看现实条件",
+                            "score":  8
+                        },
+                        {
+                            "text":  "愿意听，但暂时不想承诺太多",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得未来规划没必要谈得太早",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTJ_05",
+        "type":  "ENTJ",
+        "dimension":  "conflict",
+        "question":  "你和ENTJ伴侣因为拖延逃避责任发生争执，你通常会？",
+        "options":  [
+                        {
+                            "text":  "先降温，再明确说出感受和边界",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽量讲道理，寻找可执行方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "先沉默一下，等气氛缓和再说",
+                            "score":  5
+                        },
+                        {
+                            "text":  "直接结束讨论，避免继续冲突",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTJ_06",
+        "type":  "ENTJ",
+        "dimension":  "emotion",
+        "question":  "ENTJ伴侣兴奋地分享一个对TA很重要的想法，你会？",
+        "options":  [
+                        {
+                            "text":  "积极回应，并问TA想怎么实现",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达支持，同时补充现实提醒",
+                            "score":  8
+                        },
+                        {
+                            "text":  "礼貌听完，但不太会表现热情",
+                            "score":  5
+                        },
+                        {
+                            "text":  "马上指出风险，避免TA想太多",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTJ_07",
+        "type":  "ENTJ",
+        "dimension":  "communication",
+        "question":  "ENTJ伴侣希望你更主动表达喜欢和不满，你觉得？",
+        "options":  [
+                        {
+                            "text":  "可以，我愿意把感受说得更清楚",
+                            "score":  10
+                        },
+                        {
+                            "text":  "我会努力，但需要一点练习",
+                            "score":  8
+                        },
+                        {
+                            "text":  "我更习惯用行动表达",
+                            "score":  6
+                        },
+                        {
+                            "text":  "亲密关系不应该要求这么多表达",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTJ_08",
+        "type":  "ENTJ",
+        "dimension":  "lifestyle",
+        "question":  "面对ENTJ伴侣需要的目标一致和高效沟通，你能接受的关系节奏是？",
+        "options":  [
+                        {
+                            "text":  "亲密和自由都重要，可以灵活协调",
+                            "score":  10
+                        },
+                        {
+                            "text":  "大体接受，但需要固定的个人时间",
+                            "score":  8
+                        },
+                        {
+                            "text":  "希望TA配合我的稳定节奏",
+                            "score":  5
+                        },
+                        {
+                            "text":  "如果节奏差异大，我会很难适应",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTJ_09",
+        "type":  "ENTJ",
+        "dimension":  "values",
+        "question":  "ENTJ伴侣做决定时很看重共同推进长期计划，而你有不同意见，你会？",
+        "options":  [
+                        {
+                            "text":  "先理解TA真正重视什么，再说我的理由",
+                            "score":  10
+                        },
+                        {
+                            "text":  "比较利弊，争取找到折中方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "看谁的方案更现实就听谁的",
+                            "score":  6
+                        },
+                        {
+                            "text":  "坚持自己的判断，不想反复讨论",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTJ_10",
+        "type":  "ENTJ",
+        "dimension":  "conflict",
+        "question":  "ENTJ伴侣在冲突后希望复盘关系模式，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意复盘，并确认下次如何做得更好",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以简短复盘，重点放在解决问题",
+                            "score":  8
+                        },
+                        {
+                            "text":  "担心越聊越累，希望点到为止",
+                            "score":  5
+                        },
+                        {
+                            "text":  "过去的事不想再提",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTJ_11",
+        "type":  "ENTJ",
+        "dimension":  "emotion",
+        "question":  "如果ENTJ伴侣需要你在重要时刻站在TA身边，你会？",
+        "options":  [
+                        {
+                            "text":  "主动出现，给TA明确支持",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽力安排时间，并说明我能做什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "如果不影响我的安排就可以",
+                            "score":  5
+                        },
+                        {
+                            "text":  "我更倾向让TA自己处理",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ENTJ_12",
+        "type":  "ENTJ",
+        "dimension":  "communication",
+        "question":  "当ENTJ伴侣说“我需要你更理解我的关系需求”时，你会？",
+        "options":  [
+                        {
+                            "text":  "请TA具体说出需求，并认真调整",
+                            "score":  10
+                        },
+                        {
+                            "text":  "愿意听，也会说明我的限制",
+                            "score":  8
+                        },
+                        {
+                            "text":  "觉得自己已经做得差不多了",
+                            "score":  5
+                        },
+                        {
+                            "text":  "认为TA对关系要求太高",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INFP_01",
+        "type":  "INFP",
+        "dimension":  "emotion",
+        "question":  "当INFP伴侣因为感受被否定而情绪低落时，你会？",
+        "options":  [
+                        {
+                            "text":  "先靠近陪伴，确认TA现在最需要什么",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达关心，再一起梳理发生了什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "给TA一点时间，等TA主动开口",
+                            "score":  6
+                        },
+                        {
+                            "text":  "觉得情绪会过去，不需要特别处理",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INFP_02",
+        "type":  "INFP",
+        "dimension":  "communication",
+        "question":  "INFP伴侣想和你认真聊一次关系期待，你的反应是？",
+        "options":  [
+                        {
+                            "text":  "愿意坦诚表达，也认真听TA的需求",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以聊，但希望问题具体一点",
+                            "score":  8
+                        },
+                        {
+                            "text":  "会有点压力，倾向先观察一阵",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得谈太多会让关系变复杂",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INFP_03",
+        "type":  "INFP",
+        "dimension":  "lifestyle",
+        "question":  "INFP伴侣临时提出周末一起尝试新的安排，因为TA重视情绪安全和价值认同，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意尝试，并享受共同体验",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以，但希望保留一点个人计划",
+                            "score":  8
+                        },
+                        {
+                            "text":  "需要提前确认细节才安心",
+                            "score":  6
+                        },
+                        {
+                            "text":  "更希望维持原计划，不太想变动",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INFP_04",
+        "type":  "INFP",
+        "dimension":  "values",
+        "question":  "如果INFP伴侣谈到未来，希望你们能温柔守护彼此理想，你会？",
+        "options":  [
+                        {
+                            "text":  "认真回应，并一起把愿景落到行动",
+                            "score":  10
+                        },
+                        {
+                            "text":  "认可方向，但会先看现实条件",
+                            "score":  8
+                        },
+                        {
+                            "text":  "愿意听，但暂时不想承诺太多",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得未来规划没必要谈得太早",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INFP_05",
+        "type":  "INFP",
+        "dimension":  "conflict",
+        "question":  "你和INFP伴侣因为感受被否定发生争执，你通常会？",
+        "options":  [
+                        {
+                            "text":  "先降温，再明确说出感受和边界",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽量讲道理，寻找可执行方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "先沉默一下，等气氛缓和再说",
+                            "score":  5
+                        },
+                        {
+                            "text":  "直接结束讨论，避免继续冲突",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INFP_06",
+        "type":  "INFP",
+        "dimension":  "emotion",
+        "question":  "INFP伴侣兴奋地分享一个对TA很重要的想法，你会？",
+        "options":  [
+                        {
+                            "text":  "积极回应，并问TA想怎么实现",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达支持，同时补充现实提醒",
+                            "score":  8
+                        },
+                        {
+                            "text":  "礼貌听完，但不太会表现热情",
+                            "score":  5
+                        },
+                        {
+                            "text":  "马上指出风险，避免TA想太多",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INFP_07",
+        "type":  "INFP",
+        "dimension":  "communication",
+        "question":  "INFP伴侣希望你更主动表达喜欢和不满，你觉得？",
+        "options":  [
+                        {
+                            "text":  "可以，我愿意把感受说得更清楚",
+                            "score":  10
+                        },
+                        {
+                            "text":  "我会努力，但需要一点练习",
+                            "score":  8
+                        },
+                        {
+                            "text":  "我更习惯用行动表达",
+                            "score":  6
+                        },
+                        {
+                            "text":  "亲密关系不应该要求这么多表达",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INFP_08",
+        "type":  "INFP",
+        "dimension":  "lifestyle",
+        "question":  "面对INFP伴侣需要的情绪安全和价值认同，你能接受的关系节奏是？",
+        "options":  [
+                        {
+                            "text":  "亲密和自由都重要，可以灵活协调",
+                            "score":  10
+                        },
+                        {
+                            "text":  "大体接受，但需要固定的个人时间",
+                            "score":  8
+                        },
+                        {
+                            "text":  "希望TA配合我的稳定节奏",
+                            "score":  5
+                        },
+                        {
+                            "text":  "如果节奏差异大，我会很难适应",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INFP_09",
+        "type":  "INFP",
+        "dimension":  "values",
+        "question":  "INFP伴侣做决定时很看重温柔守护彼此理想，而你有不同意见，你会？",
+        "options":  [
+                        {
+                            "text":  "先理解TA真正重视什么，再说我的理由",
+                            "score":  10
+                        },
+                        {
+                            "text":  "比较利弊，争取找到折中方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "看谁的方案更现实就听谁的",
+                            "score":  6
+                        },
+                        {
+                            "text":  "坚持自己的判断，不想反复讨论",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INFP_10",
+        "type":  "INFP",
+        "dimension":  "conflict",
+        "question":  "INFP伴侣在冲突后希望复盘关系模式，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意复盘，并确认下次如何做得更好",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以简短复盘，重点放在解决问题",
+                            "score":  8
+                        },
+                        {
+                            "text":  "担心越聊越累，希望点到为止",
+                            "score":  5
+                        },
+                        {
+                            "text":  "过去的事不想再提",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INFP_11",
+        "type":  "INFP",
+        "dimension":  "emotion",
+        "question":  "如果INFP伴侣需要你在重要时刻站在TA身边，你会？",
+        "options":  [
+                        {
+                            "text":  "主动出现，给TA明确支持",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽力安排时间，并说明我能做什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "如果不影响我的安排就可以",
+                            "score":  5
+                        },
+                        {
+                            "text":  "我更倾向让TA自己处理",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INFP_12",
+        "type":  "INFP",
+        "dimension":  "communication",
+        "question":  "当INFP伴侣说“我需要你更理解我的关系需求”时，你会？",
+        "options":  [
+                        {
+                            "text":  "请TA具体说出需求，并认真调整",
+                            "score":  10
+                        },
+                        {
+                            "text":  "愿意听，也会说明我的限制",
+                            "score":  8
+                        },
+                        {
+                            "text":  "觉得自己已经做得差不多了",
+                            "score":  5
+                        },
+                        {
+                            "text":  "认为TA对关系要求太高",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INFJ_01",
+        "type":  "INFJ",
+        "dimension":  "emotion",
+        "question":  "当INFJ伴侣因为浅层敷衍或边界被忽略而情绪低落时，你会？",
+        "options":  [
+                        {
+                            "text":  "先靠近陪伴，确认TA现在最需要什么",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达关心，再一起梳理发生了什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "给TA一点时间，等TA主动开口",
+                            "score":  6
+                        },
+                        {
+                            "text":  "觉得情绪会过去，不需要特别处理",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INFJ_02",
+        "type":  "INFJ",
+        "dimension":  "communication",
+        "question":  "INFJ伴侣想和你认真聊一次关系期待，你的反应是？",
+        "options":  [
+                        {
+                            "text":  "愿意坦诚表达，也认真听TA的需求",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以聊，但希望问题具体一点",
+                            "score":  8
+                        },
+                        {
+                            "text":  "会有点压力，倾向先观察一阵",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得谈太多会让关系变复杂",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INFJ_03",
+        "type":  "INFJ",
+        "dimension":  "lifestyle",
+        "question":  "INFJ伴侣临时提出周末一起尝试新的安排，因为TA重视精神连接和长期承诺，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意尝试，并享受共同体验",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以，但希望保留一点个人计划",
+                            "score":  8
+                        },
+                        {
+                            "text":  "需要提前确认细节才安心",
+                            "score":  6
+                        },
+                        {
+                            "text":  "更希望维持原计划，不太想变动",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INFJ_04",
+        "type":  "INFJ",
+        "dimension":  "values",
+        "question":  "如果INFJ伴侣谈到未来，希望你们能进行深度而稳定的陪伴，你会？",
+        "options":  [
+                        {
+                            "text":  "认真回应，并一起把愿景落到行动",
+                            "score":  10
+                        },
+                        {
+                            "text":  "认可方向，但会先看现实条件",
+                            "score":  8
+                        },
+                        {
+                            "text":  "愿意听，但暂时不想承诺太多",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得未来规划没必要谈得太早",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INFJ_05",
+        "type":  "INFJ",
+        "dimension":  "conflict",
+        "question":  "你和INFJ伴侣因为浅层敷衍或边界被忽略发生争执，你通常会？",
+        "options":  [
+                        {
+                            "text":  "先降温，再明确说出感受和边界",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽量讲道理，寻找可执行方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "先沉默一下，等气氛缓和再说",
+                            "score":  5
+                        },
+                        {
+                            "text":  "直接结束讨论，避免继续冲突",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INFJ_06",
+        "type":  "INFJ",
+        "dimension":  "emotion",
+        "question":  "INFJ伴侣兴奋地分享一个对TA很重要的想法，你会？",
+        "options":  [
+                        {
+                            "text":  "积极回应，并问TA想怎么实现",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达支持，同时补充现实提醒",
+                            "score":  8
+                        },
+                        {
+                            "text":  "礼貌听完，但不太会表现热情",
+                            "score":  5
+                        },
+                        {
+                            "text":  "马上指出风险，避免TA想太多",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INFJ_07",
+        "type":  "INFJ",
+        "dimension":  "communication",
+        "question":  "INFJ伴侣希望你更主动表达喜欢和不满，你觉得？",
+        "options":  [
+                        {
+                            "text":  "可以，我愿意把感受说得更清楚",
+                            "score":  10
+                        },
+                        {
+                            "text":  "我会努力，但需要一点练习",
+                            "score":  8
+                        },
+                        {
+                            "text":  "我更习惯用行动表达",
+                            "score":  6
+                        },
+                        {
+                            "text":  "亲密关系不应该要求这么多表达",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INFJ_08",
+        "type":  "INFJ",
+        "dimension":  "lifestyle",
+        "question":  "面对INFJ伴侣需要的精神连接和长期承诺，你能接受的关系节奏是？",
+        "options":  [
+                        {
+                            "text":  "亲密和自由都重要，可以灵活协调",
+                            "score":  10
+                        },
+                        {
+                            "text":  "大体接受，但需要固定的个人时间",
+                            "score":  8
+                        },
+                        {
+                            "text":  "希望TA配合我的稳定节奏",
+                            "score":  5
+                        },
+                        {
+                            "text":  "如果节奏差异大，我会很难适应",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INFJ_09",
+        "type":  "INFJ",
+        "dimension":  "values",
+        "question":  "INFJ伴侣做决定时很看重进行深度而稳定的陪伴，而你有不同意见，你会？",
+        "options":  [
+                        {
+                            "text":  "先理解TA真正重视什么，再说我的理由",
+                            "score":  10
+                        },
+                        {
+                            "text":  "比较利弊，争取找到折中方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "看谁的方案更现实就听谁的",
+                            "score":  6
+                        },
+                        {
+                            "text":  "坚持自己的判断，不想反复讨论",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INFJ_10",
+        "type":  "INFJ",
+        "dimension":  "conflict",
+        "question":  "INFJ伴侣在冲突后希望复盘关系模式，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意复盘，并确认下次如何做得更好",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以简短复盘，重点放在解决问题",
+                            "score":  8
+                        },
+                        {
+                            "text":  "担心越聊越累，希望点到为止",
+                            "score":  5
+                        },
+                        {
+                            "text":  "过去的事不想再提",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INFJ_11",
+        "type":  "INFJ",
+        "dimension":  "emotion",
+        "question":  "如果INFJ伴侣需要你在重要时刻站在TA身边，你会？",
+        "options":  [
+                        {
+                            "text":  "主动出现，给TA明确支持",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽力安排时间，并说明我能做什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "如果不影响我的安排就可以",
+                            "score":  5
+                        },
+                        {
+                            "text":  "我更倾向让TA自己处理",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INFJ_12",
+        "type":  "INFJ",
+        "dimension":  "communication",
+        "question":  "当INFJ伴侣说“我需要你更理解我的关系需求”时，你会？",
+        "options":  [
+                        {
+                            "text":  "请TA具体说出需求，并认真调整",
+                            "score":  10
+                        },
+                        {
+                            "text":  "愿意听，也会说明我的限制",
+                            "score":  8
+                        },
+                        {
+                            "text":  "觉得自己已经做得差不多了",
+                            "score":  5
+                        },
+                        {
+                            "text":  "认为TA对关系要求太高",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INTP_01",
+        "type":  "INTP",
+        "dimension":  "emotion",
+        "question":  "当INTP伴侣因为高压情绪追问而情绪低落时，你会？",
+        "options":  [
+                        {
+                            "text":  "先靠近陪伴，确认TA现在最需要什么",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达关心，再一起梳理发生了什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "给TA一点时间，等TA主动开口",
+                            "score":  6
+                        },
+                        {
+                            "text":  "觉得情绪会过去，不需要特别处理",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INTP_02",
+        "type":  "INTP",
+        "dimension":  "communication",
+        "question":  "INTP伴侣想和你认真聊一次关系期待，你的反应是？",
+        "options":  [
+                        {
+                            "text":  "愿意坦诚表达，也认真听TA的需求",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以聊，但希望问题具体一点",
+                            "score":  8
+                        },
+                        {
+                            "text":  "会有点压力，倾向先观察一阵",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得谈太多会让关系变复杂",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INTP_03",
+        "type":  "INTP",
+        "dimension":  "lifestyle",
+        "question":  "INTP伴侣临时提出周末一起尝试新的安排，因为TA重视独立空间和理性讨论，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意尝试，并享受共同体验",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以，但希望保留一点个人计划",
+                            "score":  8
+                        },
+                        {
+                            "text":  "需要提前确认细节才安心",
+                            "score":  6
+                        },
+                        {
+                            "text":  "更希望维持原计划，不太想变动",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INTP_04",
+        "type":  "INTP",
+        "dimension":  "values",
+        "question":  "如果INTP伴侣谈到未来，希望你们能低压又有启发地相处，你会？",
+        "options":  [
+                        {
+                            "text":  "认真回应，并一起把愿景落到行动",
+                            "score":  10
+                        },
+                        {
+                            "text":  "认可方向，但会先看现实条件",
+                            "score":  8
+                        },
+                        {
+                            "text":  "愿意听，但暂时不想承诺太多",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得未来规划没必要谈得太早",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INTP_05",
+        "type":  "INTP",
+        "dimension":  "conflict",
+        "question":  "你和INTP伴侣因为高压情绪追问发生争执，你通常会？",
+        "options":  [
+                        {
+                            "text":  "先降温，再明确说出感受和边界",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽量讲道理，寻找可执行方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "先沉默一下，等气氛缓和再说",
+                            "score":  5
+                        },
+                        {
+                            "text":  "直接结束讨论，避免继续冲突",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INTP_06",
+        "type":  "INTP",
+        "dimension":  "emotion",
+        "question":  "INTP伴侣兴奋地分享一个对TA很重要的想法，你会？",
+        "options":  [
+                        {
+                            "text":  "积极回应，并问TA想怎么实现",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达支持，同时补充现实提醒",
+                            "score":  8
+                        },
+                        {
+                            "text":  "礼貌听完，但不太会表现热情",
+                            "score":  5
+                        },
+                        {
+                            "text":  "马上指出风险，避免TA想太多",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INTP_07",
+        "type":  "INTP",
+        "dimension":  "communication",
+        "question":  "INTP伴侣希望你更主动表达喜欢和不满，你觉得？",
+        "options":  [
+                        {
+                            "text":  "可以，我愿意把感受说得更清楚",
+                            "score":  10
+                        },
+                        {
+                            "text":  "我会努力，但需要一点练习",
+                            "score":  8
+                        },
+                        {
+                            "text":  "我更习惯用行动表达",
+                            "score":  6
+                        },
+                        {
+                            "text":  "亲密关系不应该要求这么多表达",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INTP_08",
+        "type":  "INTP",
+        "dimension":  "lifestyle",
+        "question":  "面对INTP伴侣需要的独立空间和理性讨论，你能接受的关系节奏是？",
+        "options":  [
+                        {
+                            "text":  "亲密和自由都重要，可以灵活协调",
+                            "score":  10
+                        },
+                        {
+                            "text":  "大体接受，但需要固定的个人时间",
+                            "score":  8
+                        },
+                        {
+                            "text":  "希望TA配合我的稳定节奏",
+                            "score":  5
+                        },
+                        {
+                            "text":  "如果节奏差异大，我会很难适应",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INTP_09",
+        "type":  "INTP",
+        "dimension":  "values",
+        "question":  "INTP伴侣做决定时很看重低压又有启发地相处，而你有不同意见，你会？",
+        "options":  [
+                        {
+                            "text":  "先理解TA真正重视什么，再说我的理由",
+                            "score":  10
+                        },
+                        {
+                            "text":  "比较利弊，争取找到折中方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "看谁的方案更现实就听谁的",
+                            "score":  6
+                        },
+                        {
+                            "text":  "坚持自己的判断，不想反复讨论",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INTP_10",
+        "type":  "INTP",
+        "dimension":  "conflict",
+        "question":  "INTP伴侣在冲突后希望复盘关系模式，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意复盘，并确认下次如何做得更好",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以简短复盘，重点放在解决问题",
+                            "score":  8
+                        },
+                        {
+                            "text":  "担心越聊越累，希望点到为止",
+                            "score":  5
+                        },
+                        {
+                            "text":  "过去的事不想再提",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INTP_11",
+        "type":  "INTP",
+        "dimension":  "emotion",
+        "question":  "如果INTP伴侣需要你在重要时刻站在TA身边，你会？",
+        "options":  [
+                        {
+                            "text":  "主动出现，给TA明确支持",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽力安排时间，并说明我能做什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "如果不影响我的安排就可以",
+                            "score":  5
+                        },
+                        {
+                            "text":  "我更倾向让TA自己处理",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INTP_12",
+        "type":  "INTP",
+        "dimension":  "communication",
+        "question":  "当INTP伴侣说“我需要你更理解我的关系需求”时，你会？",
+        "options":  [
+                        {
+                            "text":  "请TA具体说出需求，并认真调整",
+                            "score":  10
+                        },
+                        {
+                            "text":  "愿意听，也会说明我的限制",
+                            "score":  8
+                        },
+                        {
+                            "text":  "觉得自己已经做得差不多了",
+                            "score":  5
+                        },
+                        {
+                            "text":  "认为TA对关系要求太高",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INTJ_01",
+        "type":  "INTJ",
+        "dimension":  "emotion",
+        "question":  "当INTJ伴侣因为混乱低效或打断边界而情绪低落时，你会？",
+        "options":  [
+                        {
+                            "text":  "先靠近陪伴，确认TA现在最需要什么",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达关心，再一起梳理发生了什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "给TA一点时间，等TA主动开口",
+                            "score":  6
+                        },
+                        {
+                            "text":  "觉得情绪会过去，不需要特别处理",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INTJ_02",
+        "type":  "INTJ",
+        "dimension":  "communication",
+        "question":  "INTJ伴侣想和你认真聊一次关系期待，你的反应是？",
+        "options":  [
+                        {
+                            "text":  "愿意坦诚表达，也认真听TA的需求",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以聊，但希望问题具体一点",
+                            "score":  8
+                        },
+                        {
+                            "text":  "会有点压力，倾向先观察一阵",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得谈太多会让关系变复杂",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INTJ_03",
+        "type":  "INTJ",
+        "dimension":  "lifestyle",
+        "question":  "INTJ伴侣临时提出周末一起尝试新的安排，因为TA重视尊重独立和清晰规划，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意尝试，并享受共同体验",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以，但希望保留一点个人计划",
+                            "score":  8
+                        },
+                        {
+                            "text":  "需要提前确认细节才安心",
+                            "score":  6
+                        },
+                        {
+                            "text":  "更希望维持原计划，不太想变动",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INTJ_04",
+        "type":  "INTJ",
+        "dimension":  "values",
+        "question":  "如果INTJ伴侣谈到未来，希望你们能建立可信赖的长期路径，你会？",
+        "options":  [
+                        {
+                            "text":  "认真回应，并一起把愿景落到行动",
+                            "score":  10
+                        },
+                        {
+                            "text":  "认可方向，但会先看现实条件",
+                            "score":  8
+                        },
+                        {
+                            "text":  "愿意听，但暂时不想承诺太多",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得未来规划没必要谈得太早",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INTJ_05",
+        "type":  "INTJ",
+        "dimension":  "conflict",
+        "question":  "你和INTJ伴侣因为混乱低效或打断边界发生争执，你通常会？",
+        "options":  [
+                        {
+                            "text":  "先降温，再明确说出感受和边界",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽量讲道理，寻找可执行方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "先沉默一下，等气氛缓和再说",
+                            "score":  5
+                        },
+                        {
+                            "text":  "直接结束讨论，避免继续冲突",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INTJ_06",
+        "type":  "INTJ",
+        "dimension":  "emotion",
+        "question":  "INTJ伴侣兴奋地分享一个对TA很重要的想法，你会？",
+        "options":  [
+                        {
+                            "text":  "积极回应，并问TA想怎么实现",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达支持，同时补充现实提醒",
+                            "score":  8
+                        },
+                        {
+                            "text":  "礼貌听完，但不太会表现热情",
+                            "score":  5
+                        },
+                        {
+                            "text":  "马上指出风险，避免TA想太多",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INTJ_07",
+        "type":  "INTJ",
+        "dimension":  "communication",
+        "question":  "INTJ伴侣希望你更主动表达喜欢和不满，你觉得？",
+        "options":  [
+                        {
+                            "text":  "可以，我愿意把感受说得更清楚",
+                            "score":  10
+                        },
+                        {
+                            "text":  "我会努力，但需要一点练习",
+                            "score":  8
+                        },
+                        {
+                            "text":  "我更习惯用行动表达",
+                            "score":  6
+                        },
+                        {
+                            "text":  "亲密关系不应该要求这么多表达",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INTJ_08",
+        "type":  "INTJ",
+        "dimension":  "lifestyle",
+        "question":  "面对INTJ伴侣需要的尊重独立和清晰规划，你能接受的关系节奏是？",
+        "options":  [
+                        {
+                            "text":  "亲密和自由都重要，可以灵活协调",
+                            "score":  10
+                        },
+                        {
+                            "text":  "大体接受，但需要固定的个人时间",
+                            "score":  8
+                        },
+                        {
+                            "text":  "希望TA配合我的稳定节奏",
+                            "score":  5
+                        },
+                        {
+                            "text":  "如果节奏差异大，我会很难适应",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INTJ_09",
+        "type":  "INTJ",
+        "dimension":  "values",
+        "question":  "INTJ伴侣做决定时很看重建立可信赖的长期路径，而你有不同意见，你会？",
+        "options":  [
+                        {
+                            "text":  "先理解TA真正重视什么，再说我的理由",
+                            "score":  10
+                        },
+                        {
+                            "text":  "比较利弊，争取找到折中方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "看谁的方案更现实就听谁的",
+                            "score":  6
+                        },
+                        {
+                            "text":  "坚持自己的判断，不想反复讨论",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "INTJ_10",
+        "type":  "INTJ",
+        "dimension":  "conflict",
+        "question":  "INTJ伴侣在冲突后希望复盘关系模式，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意复盘，并确认下次如何做得更好",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以简短复盘，重点放在解决问题",
+                            "score":  8
+                        },
+                        {
+                            "text":  "担心越聊越累，希望点到为止",
+                            "score":  5
+                        },
+                        {
+                            "text":  "过去的事不想再提",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INTJ_11",
+        "type":  "INTJ",
+        "dimension":  "emotion",
+        "question":  "如果INTJ伴侣需要你在重要时刻站在TA身边，你会？",
+        "options":  [
+                        {
+                            "text":  "主动出现，给TA明确支持",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽力安排时间，并说明我能做什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "如果不影响我的安排就可以",
+                            "score":  5
+                        },
+                        {
+                            "text":  "我更倾向让TA自己处理",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "INTJ_12",
+        "type":  "INTJ",
+        "dimension":  "communication",
+        "question":  "当INTJ伴侣说“我需要你更理解我的关系需求”时，你会？",
+        "options":  [
+                        {
+                            "text":  "请TA具体说出需求，并认真调整",
+                            "score":  10
+                        },
+                        {
+                            "text":  "愿意听，也会说明我的限制",
+                            "score":  8
+                        },
+                        {
+                            "text":  "觉得自己已经做得差不多了",
+                            "score":  5
+                        },
+                        {
+                            "text":  "认为TA对关系要求太高",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFP_01",
+        "type":  "ESFP",
+        "dimension":  "emotion",
+        "question":  "当ESFP伴侣因为经常被扫兴而情绪低落时，你会？",
+        "options":  [
+                        {
+                            "text":  "先靠近陪伴，确认TA现在最需要什么",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达关心，再一起梳理发生了什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "给TA一点时间，等TA主动开口",
+                            "score":  6
+                        },
+                        {
+                            "text":  "觉得情绪会过去，不需要特别处理",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFP_02",
+        "type":  "ESFP",
+        "dimension":  "communication",
+        "question":  "ESFP伴侣想和你认真聊一次关系期待，你的反应是？",
+        "options":  [
+                        {
+                            "text":  "愿意坦诚表达，也认真听TA的需求",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以聊，但希望问题具体一点",
+                            "score":  8
+                        },
+                        {
+                            "text":  "会有点压力，倾向先观察一阵",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得谈太多会让关系变复杂",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFP_03",
+        "type":  "ESFP",
+        "dimension":  "lifestyle",
+        "question":  "ESFP伴侣临时提出周末一起尝试新的安排，因为TA重视即时陪伴和生活乐趣，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意尝试，并享受共同体验",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以，但希望保留一点个人计划",
+                            "score":  8
+                        },
+                        {
+                            "text":  "需要提前确认细节才安心",
+                            "score":  6
+                        },
+                        {
+                            "text":  "更希望维持原计划，不太想变动",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFP_04",
+        "type":  "ESFP",
+        "dimension":  "values",
+        "question":  "如果ESFP伴侣谈到未来，希望你们能一起体验真实快乐，你会？",
+        "options":  [
+                        {
+                            "text":  "认真回应，并一起把愿景落到行动",
+                            "score":  10
+                        },
+                        {
+                            "text":  "认可方向，但会先看现实条件",
+                            "score":  8
+                        },
+                        {
+                            "text":  "愿意听，但暂时不想承诺太多",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得未来规划没必要谈得太早",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFP_05",
+        "type":  "ESFP",
+        "dimension":  "conflict",
+        "question":  "你和ESFP伴侣因为经常被扫兴发生争执，你通常会？",
+        "options":  [
+                        {
+                            "text":  "先降温，再明确说出感受和边界",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽量讲道理，寻找可执行方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "先沉默一下，等气氛缓和再说",
+                            "score":  5
+                        },
+                        {
+                            "text":  "直接结束讨论，避免继续冲突",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFP_06",
+        "type":  "ESFP",
+        "dimension":  "emotion",
+        "question":  "ESFP伴侣兴奋地分享一个对TA很重要的想法，你会？",
+        "options":  [
+                        {
+                            "text":  "积极回应，并问TA想怎么实现",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达支持，同时补充现实提醒",
+                            "score":  8
+                        },
+                        {
+                            "text":  "礼貌听完，但不太会表现热情",
+                            "score":  5
+                        },
+                        {
+                            "text":  "马上指出风险，避免TA想太多",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFP_07",
+        "type":  "ESFP",
+        "dimension":  "communication",
+        "question":  "ESFP伴侣希望你更主动表达喜欢和不满，你觉得？",
+        "options":  [
+                        {
+                            "text":  "可以，我愿意把感受说得更清楚",
+                            "score":  10
+                        },
+                        {
+                            "text":  "我会努力，但需要一点练习",
+                            "score":  8
+                        },
+                        {
+                            "text":  "我更习惯用行动表达",
+                            "score":  6
+                        },
+                        {
+                            "text":  "亲密关系不应该要求这么多表达",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFP_08",
+        "type":  "ESFP",
+        "dimension":  "lifestyle",
+        "question":  "面对ESFP伴侣需要的即时陪伴和生活乐趣，你能接受的关系节奏是？",
+        "options":  [
+                        {
+                            "text":  "亲密和自由都重要，可以灵活协调",
+                            "score":  10
+                        },
+                        {
+                            "text":  "大体接受，但需要固定的个人时间",
+                            "score":  8
+                        },
+                        {
+                            "text":  "希望TA配合我的稳定节奏",
+                            "score":  5
+                        },
+                        {
+                            "text":  "如果节奏差异大，我会很难适应",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFP_09",
+        "type":  "ESFP",
+        "dimension":  "values",
+        "question":  "ESFP伴侣做决定时很看重一起体验真实快乐，而你有不同意见，你会？",
+        "options":  [
+                        {
+                            "text":  "先理解TA真正重视什么，再说我的理由",
+                            "score":  10
+                        },
+                        {
+                            "text":  "比较利弊，争取找到折中方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "看谁的方案更现实就听谁的",
+                            "score":  6
+                        },
+                        {
+                            "text":  "坚持自己的判断，不想反复讨论",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFP_10",
+        "type":  "ESFP",
+        "dimension":  "conflict",
+        "question":  "ESFP伴侣在冲突后希望复盘关系模式，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意复盘，并确认下次如何做得更好",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以简短复盘，重点放在解决问题",
+                            "score":  8
+                        },
+                        {
+                            "text":  "担心越聊越累，希望点到为止",
+                            "score":  5
+                        },
+                        {
+                            "text":  "过去的事不想再提",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFP_11",
+        "type":  "ESFP",
+        "dimension":  "emotion",
+        "question":  "如果ESFP伴侣需要你在重要时刻站在TA身边，你会？",
+        "options":  [
+                        {
+                            "text":  "主动出现，给TA明确支持",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽力安排时间，并说明我能做什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "如果不影响我的安排就可以",
+                            "score":  5
+                        },
+                        {
+                            "text":  "我更倾向让TA自己处理",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFP_12",
+        "type":  "ESFP",
+        "dimension":  "communication",
+        "question":  "当ESFP伴侣说“我需要你更理解我的关系需求”时，你会？",
+        "options":  [
+                        {
+                            "text":  "请TA具体说出需求，并认真调整",
+                            "score":  10
+                        },
+                        {
+                            "text":  "愿意听，也会说明我的限制",
+                            "score":  8
+                        },
+                        {
+                            "text":  "觉得自己已经做得差不多了",
+                            "score":  5
+                        },
+                        {
+                            "text":  "认为TA对关系要求太高",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFJ_01",
+        "type":  "ESFJ",
+        "dimension":  "emotion",
+        "question":  "当ESFJ伴侣因为忽冷忽热而情绪低落时，你会？",
+        "options":  [
+                        {
+                            "text":  "先靠近陪伴，确认TA现在最需要什么",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达关心，再一起梳理发生了什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "给TA一点时间，等TA主动开口",
+                            "score":  6
+                        },
+                        {
+                            "text":  "觉得情绪会过去，不需要特别处理",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFJ_02",
+        "type":  "ESFJ",
+        "dimension":  "communication",
+        "question":  "ESFJ伴侣想和你认真聊一次关系期待，你的反应是？",
+        "options":  [
+                        {
+                            "text":  "愿意坦诚表达，也认真听TA的需求",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以聊，但希望问题具体一点",
+                            "score":  8
+                        },
+                        {
+                            "text":  "会有点压力，倾向先观察一阵",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得谈太多会让关系变复杂",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFJ_03",
+        "type":  "ESFJ",
+        "dimension":  "lifestyle",
+        "question":  "ESFJ伴侣临时提出周末一起尝试新的安排，因为TA重视稳定承诺和日常回应，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意尝试，并享受共同体验",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以，但希望保留一点个人计划",
+                            "score":  8
+                        },
+                        {
+                            "text":  "需要提前确认细节才安心",
+                            "score":  6
+                        },
+                        {
+                            "text":  "更希望维持原计划，不太想变动",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFJ_04",
+        "type":  "ESFJ",
+        "dimension":  "values",
+        "question":  "如果ESFJ伴侣谈到未来，希望你们能共同经营生活细节，你会？",
+        "options":  [
+                        {
+                            "text":  "认真回应，并一起把愿景落到行动",
+                            "score":  10
+                        },
+                        {
+                            "text":  "认可方向，但会先看现实条件",
+                            "score":  8
+                        },
+                        {
+                            "text":  "愿意听，但暂时不想承诺太多",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得未来规划没必要谈得太早",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFJ_05",
+        "type":  "ESFJ",
+        "dimension":  "conflict",
+        "question":  "你和ESFJ伴侣因为忽冷忽热发生争执，你通常会？",
+        "options":  [
+                        {
+                            "text":  "先降温，再明确说出感受和边界",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽量讲道理，寻找可执行方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "先沉默一下，等气氛缓和再说",
+                            "score":  5
+                        },
+                        {
+                            "text":  "直接结束讨论，避免继续冲突",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFJ_06",
+        "type":  "ESFJ",
+        "dimension":  "emotion",
+        "question":  "ESFJ伴侣兴奋地分享一个对TA很重要的想法，你会？",
+        "options":  [
+                        {
+                            "text":  "积极回应，并问TA想怎么实现",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达支持，同时补充现实提醒",
+                            "score":  8
+                        },
+                        {
+                            "text":  "礼貌听完，但不太会表现热情",
+                            "score":  5
+                        },
+                        {
+                            "text":  "马上指出风险，避免TA想太多",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFJ_07",
+        "type":  "ESFJ",
+        "dimension":  "communication",
+        "question":  "ESFJ伴侣希望你更主动表达喜欢和不满，你觉得？",
+        "options":  [
+                        {
+                            "text":  "可以，我愿意把感受说得更清楚",
+                            "score":  10
+                        },
+                        {
+                            "text":  "我会努力，但需要一点练习",
+                            "score":  8
+                        },
+                        {
+                            "text":  "我更习惯用行动表达",
+                            "score":  6
+                        },
+                        {
+                            "text":  "亲密关系不应该要求这么多表达",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFJ_08",
+        "type":  "ESFJ",
+        "dimension":  "lifestyle",
+        "question":  "面对ESFJ伴侣需要的稳定承诺和日常回应，你能接受的关系节奏是？",
+        "options":  [
+                        {
+                            "text":  "亲密和自由都重要，可以灵活协调",
+                            "score":  10
+                        },
+                        {
+                            "text":  "大体接受，但需要固定的个人时间",
+                            "score":  8
+                        },
+                        {
+                            "text":  "希望TA配合我的稳定节奏",
+                            "score":  5
+                        },
+                        {
+                            "text":  "如果节奏差异大，我会很难适应",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFJ_09",
+        "type":  "ESFJ",
+        "dimension":  "values",
+        "question":  "ESFJ伴侣做决定时很看重共同经营生活细节，而你有不同意见，你会？",
+        "options":  [
+                        {
+                            "text":  "先理解TA真正重视什么，再说我的理由",
+                            "score":  10
+                        },
+                        {
+                            "text":  "比较利弊，争取找到折中方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "看谁的方案更现实就听谁的",
+                            "score":  6
+                        },
+                        {
+                            "text":  "坚持自己的判断，不想反复讨论",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFJ_10",
+        "type":  "ESFJ",
+        "dimension":  "conflict",
+        "question":  "ESFJ伴侣在冲突后希望复盘关系模式，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意复盘，并确认下次如何做得更好",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以简短复盘，重点放在解决问题",
+                            "score":  8
+                        },
+                        {
+                            "text":  "担心越聊越累，希望点到为止",
+                            "score":  5
+                        },
+                        {
+                            "text":  "过去的事不想再提",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFJ_11",
+        "type":  "ESFJ",
+        "dimension":  "emotion",
+        "question":  "如果ESFJ伴侣需要你在重要时刻站在TA身边，你会？",
+        "options":  [
+                        {
+                            "text":  "主动出现，给TA明确支持",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽力安排时间，并说明我能做什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "如果不影响我的安排就可以",
+                            "score":  5
+                        },
+                        {
+                            "text":  "我更倾向让TA自己处理",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESFJ_12",
+        "type":  "ESFJ",
+        "dimension":  "communication",
+        "question":  "当ESFJ伴侣说“我需要你更理解我的关系需求”时，你会？",
+        "options":  [
+                        {
+                            "text":  "请TA具体说出需求，并认真调整",
+                            "score":  10
+                        },
+                        {
+                            "text":  "愿意听，也会说明我的限制",
+                            "score":  8
+                        },
+                        {
+                            "text":  "觉得自己已经做得差不多了",
+                            "score":  5
+                        },
+                        {
+                            "text":  "认为TA对关系要求太高",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTP_01",
+        "type":  "ESTP",
+        "dimension":  "emotion",
+        "question":  "当ESTP伴侣因为过度说教或限制行动而情绪低落时，你会？",
+        "options":  [
+                        {
+                            "text":  "先靠近陪伴，确认TA现在最需要什么",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达关心，再一起梳理发生了什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "给TA一点时间，等TA主动开口",
+                            "score":  6
+                        },
+                        {
+                            "text":  "觉得情绪会过去，不需要特别处理",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTP_02",
+        "type":  "ESTP",
+        "dimension":  "communication",
+        "question":  "ESTP伴侣想和你认真聊一次关系期待，你的反应是？",
+        "options":  [
+                        {
+                            "text":  "愿意坦诚表达，也认真听TA的需求",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以聊，但希望问题具体一点",
+                            "score":  8
+                        },
+                        {
+                            "text":  "会有点压力，倾向先观察一阵",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得谈太多会让关系变复杂",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTP_03",
+        "type":  "ESTP",
+        "dimension":  "lifestyle",
+        "question":  "ESTP伴侣临时提出周末一起尝试新的安排，因为TA重视直接沟通和共同体验，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意尝试，并享受共同体验",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以，但希望保留一点个人计划",
+                            "score":  8
+                        },
+                        {
+                            "text":  "需要提前确认细节才安心",
+                            "score":  6
+                        },
+                        {
+                            "text":  "更希望维持原计划，不太想变动",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTP_04",
+        "type":  "ESTP",
+        "dimension":  "values",
+        "question":  "如果ESTP伴侣谈到未来，希望你们能用行动解决关系问题，你会？",
+        "options":  [
+                        {
+                            "text":  "认真回应，并一起把愿景落到行动",
+                            "score":  10
+                        },
+                        {
+                            "text":  "认可方向，但会先看现实条件",
+                            "score":  8
+                        },
+                        {
+                            "text":  "愿意听，但暂时不想承诺太多",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得未来规划没必要谈得太早",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTP_05",
+        "type":  "ESTP",
+        "dimension":  "conflict",
+        "question":  "你和ESTP伴侣因为过度说教或限制行动发生争执，你通常会？",
+        "options":  [
+                        {
+                            "text":  "先降温，再明确说出感受和边界",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽量讲道理，寻找可执行方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "先沉默一下，等气氛缓和再说",
+                            "score":  5
+                        },
+                        {
+                            "text":  "直接结束讨论，避免继续冲突",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTP_06",
+        "type":  "ESTP",
+        "dimension":  "emotion",
+        "question":  "ESTP伴侣兴奋地分享一个对TA很重要的想法，你会？",
+        "options":  [
+                        {
+                            "text":  "积极回应，并问TA想怎么实现",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达支持，同时补充现实提醒",
+                            "score":  8
+                        },
+                        {
+                            "text":  "礼貌听完，但不太会表现热情",
+                            "score":  5
+                        },
+                        {
+                            "text":  "马上指出风险，避免TA想太多",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTP_07",
+        "type":  "ESTP",
+        "dimension":  "communication",
+        "question":  "ESTP伴侣希望你更主动表达喜欢和不满，你觉得？",
+        "options":  [
+                        {
+                            "text":  "可以，我愿意把感受说得更清楚",
+                            "score":  10
+                        },
+                        {
+                            "text":  "我会努力，但需要一点练习",
+                            "score":  8
+                        },
+                        {
+                            "text":  "我更习惯用行动表达",
+                            "score":  6
+                        },
+                        {
+                            "text":  "亲密关系不应该要求这么多表达",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTP_08",
+        "type":  "ESTP",
+        "dimension":  "lifestyle",
+        "question":  "面对ESTP伴侣需要的直接沟通和共同体验，你能接受的关系节奏是？",
+        "options":  [
+                        {
+                            "text":  "亲密和自由都重要，可以灵活协调",
+                            "score":  10
+                        },
+                        {
+                            "text":  "大体接受，但需要固定的个人时间",
+                            "score":  8
+                        },
+                        {
+                            "text":  "希望TA配合我的稳定节奏",
+                            "score":  5
+                        },
+                        {
+                            "text":  "如果节奏差异大，我会很难适应",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTP_09",
+        "type":  "ESTP",
+        "dimension":  "values",
+        "question":  "ESTP伴侣做决定时很看重用行动解决关系问题，而你有不同意见，你会？",
+        "options":  [
+                        {
+                            "text":  "先理解TA真正重视什么，再说我的理由",
+                            "score":  10
+                        },
+                        {
+                            "text":  "比较利弊，争取找到折中方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "看谁的方案更现实就听谁的",
+                            "score":  6
+                        },
+                        {
+                            "text":  "坚持自己的判断，不想反复讨论",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTP_10",
+        "type":  "ESTP",
+        "dimension":  "conflict",
+        "question":  "ESTP伴侣在冲突后希望复盘关系模式，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意复盘，并确认下次如何做得更好",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以简短复盘，重点放在解决问题",
+                            "score":  8
+                        },
+                        {
+                            "text":  "担心越聊越累，希望点到为止",
+                            "score":  5
+                        },
+                        {
+                            "text":  "过去的事不想再提",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTP_11",
+        "type":  "ESTP",
+        "dimension":  "emotion",
+        "question":  "如果ESTP伴侣需要你在重要时刻站在TA身边，你会？",
+        "options":  [
+                        {
+                            "text":  "主动出现，给TA明确支持",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽力安排时间，并说明我能做什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "如果不影响我的安排就可以",
+                            "score":  5
+                        },
+                        {
+                            "text":  "我更倾向让TA自己处理",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTP_12",
+        "type":  "ESTP",
+        "dimension":  "communication",
+        "question":  "当ESTP伴侣说“我需要你更理解我的关系需求”时，你会？",
+        "options":  [
+                        {
+                            "text":  "请TA具体说出需求，并认真调整",
+                            "score":  10
+                        },
+                        {
+                            "text":  "愿意听，也会说明我的限制",
+                            "score":  8
+                        },
+                        {
+                            "text":  "觉得自己已经做得差不多了",
+                            "score":  5
+                        },
+                        {
+                            "text":  "认为TA对关系要求太高",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTJ_01",
+        "type":  "ESTJ",
+        "dimension":  "emotion",
+        "question":  "当ESTJ伴侣因为承诺模糊或缺乏秩序而情绪低落时，你会？",
+        "options":  [
+                        {
+                            "text":  "先靠近陪伴，确认TA现在最需要什么",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达关心，再一起梳理发生了什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "给TA一点时间，等TA主动开口",
+                            "score":  6
+                        },
+                        {
+                            "text":  "觉得情绪会过去，不需要特别处理",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTJ_02",
+        "type":  "ESTJ",
+        "dimension":  "communication",
+        "question":  "ESTJ伴侣想和你认真聊一次关系期待，你的反应是？",
+        "options":  [
+                        {
+                            "text":  "愿意坦诚表达，也认真听TA的需求",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以聊，但希望问题具体一点",
+                            "score":  8
+                        },
+                        {
+                            "text":  "会有点压力，倾向先观察一阵",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得谈太多会让关系变复杂",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTJ_03",
+        "type":  "ESTJ",
+        "dimension":  "lifestyle",
+        "question":  "ESTJ伴侣临时提出周末一起尝试新的安排，因为TA重视明确责任和现实规划，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意尝试，并享受共同体验",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以，但希望保留一点个人计划",
+                            "score":  8
+                        },
+                        {
+                            "text":  "需要提前确认细节才安心",
+                            "score":  6
+                        },
+                        {
+                            "text":  "更希望维持原计划，不太想变动",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTJ_04",
+        "type":  "ESTJ",
+        "dimension":  "values",
+        "question":  "如果ESTJ伴侣谈到未来，希望你们能清楚分工并可靠执行，你会？",
+        "options":  [
+                        {
+                            "text":  "认真回应，并一起把愿景落到行动",
+                            "score":  10
+                        },
+                        {
+                            "text":  "认可方向，但会先看现实条件",
+                            "score":  8
+                        },
+                        {
+                            "text":  "愿意听，但暂时不想承诺太多",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得未来规划没必要谈得太早",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTJ_05",
+        "type":  "ESTJ",
+        "dimension":  "conflict",
+        "question":  "你和ESTJ伴侣因为承诺模糊或缺乏秩序发生争执，你通常会？",
+        "options":  [
+                        {
+                            "text":  "先降温，再明确说出感受和边界",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽量讲道理，寻找可执行方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "先沉默一下，等气氛缓和再说",
+                            "score":  5
+                        },
+                        {
+                            "text":  "直接结束讨论，避免继续冲突",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTJ_06",
+        "type":  "ESTJ",
+        "dimension":  "emotion",
+        "question":  "ESTJ伴侣兴奋地分享一个对TA很重要的想法，你会？",
+        "options":  [
+                        {
+                            "text":  "积极回应，并问TA想怎么实现",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达支持，同时补充现实提醒",
+                            "score":  8
+                        },
+                        {
+                            "text":  "礼貌听完，但不太会表现热情",
+                            "score":  5
+                        },
+                        {
+                            "text":  "马上指出风险，避免TA想太多",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTJ_07",
+        "type":  "ESTJ",
+        "dimension":  "communication",
+        "question":  "ESTJ伴侣希望你更主动表达喜欢和不满，你觉得？",
+        "options":  [
+                        {
+                            "text":  "可以，我愿意把感受说得更清楚",
+                            "score":  10
+                        },
+                        {
+                            "text":  "我会努力，但需要一点练习",
+                            "score":  8
+                        },
+                        {
+                            "text":  "我更习惯用行动表达",
+                            "score":  6
+                        },
+                        {
+                            "text":  "亲密关系不应该要求这么多表达",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTJ_08",
+        "type":  "ESTJ",
+        "dimension":  "lifestyle",
+        "question":  "面对ESTJ伴侣需要的明确责任和现实规划，你能接受的关系节奏是？",
+        "options":  [
+                        {
+                            "text":  "亲密和自由都重要，可以灵活协调",
+                            "score":  10
+                        },
+                        {
+                            "text":  "大体接受，但需要固定的个人时间",
+                            "score":  8
+                        },
+                        {
+                            "text":  "希望TA配合我的稳定节奏",
+                            "score":  5
+                        },
+                        {
+                            "text":  "如果节奏差异大，我会很难适应",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTJ_09",
+        "type":  "ESTJ",
+        "dimension":  "values",
+        "question":  "ESTJ伴侣做决定时很看重清楚分工并可靠执行，而你有不同意见，你会？",
+        "options":  [
+                        {
+                            "text":  "先理解TA真正重视什么，再说我的理由",
+                            "score":  10
+                        },
+                        {
+                            "text":  "比较利弊，争取找到折中方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "看谁的方案更现实就听谁的",
+                            "score":  6
+                        },
+                        {
+                            "text":  "坚持自己的判断，不想反复讨论",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTJ_10",
+        "type":  "ESTJ",
+        "dimension":  "conflict",
+        "question":  "ESTJ伴侣在冲突后希望复盘关系模式，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意复盘，并确认下次如何做得更好",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以简短复盘，重点放在解决问题",
+                            "score":  8
+                        },
+                        {
+                            "text":  "担心越聊越累，希望点到为止",
+                            "score":  5
+                        },
+                        {
+                            "text":  "过去的事不想再提",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTJ_11",
+        "type":  "ESTJ",
+        "dimension":  "emotion",
+        "question":  "如果ESTJ伴侣需要你在重要时刻站在TA身边，你会？",
+        "options":  [
+                        {
+                            "text":  "主动出现，给TA明确支持",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽力安排时间，并说明我能做什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "如果不影响我的安排就可以",
+                            "score":  5
+                        },
+                        {
+                            "text":  "我更倾向让TA自己处理",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ESTJ_12",
+        "type":  "ESTJ",
+        "dimension":  "communication",
+        "question":  "当ESTJ伴侣说“我需要你更理解我的关系需求”时，你会？",
+        "options":  [
+                        {
+                            "text":  "请TA具体说出需求，并认真调整",
+                            "score":  10
+                        },
+                        {
+                            "text":  "愿意听，也会说明我的限制",
+                            "score":  8
+                        },
+                        {
+                            "text":  "觉得自己已经做得差不多了",
+                            "score":  5
+                        },
+                        {
+                            "text":  "认为TA对关系要求太高",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFP_01",
+        "type":  "ISFP",
+        "dimension":  "emotion",
+        "question":  "当ISFP伴侣因为被强迫改变而情绪低落时，你会？",
+        "options":  [
+                        {
+                            "text":  "先靠近陪伴，确认TA现在最需要什么",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达关心，再一起梳理发生了什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "给TA一点时间，等TA主动开口",
+                            "score":  6
+                        },
+                        {
+                            "text":  "觉得情绪会过去，不需要特别处理",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFP_02",
+        "type":  "ISFP",
+        "dimension":  "communication",
+        "question":  "ISFP伴侣想和你认真聊一次关系期待，你的反应是？",
+        "options":  [
+                        {
+                            "text":  "愿意坦诚表达，也认真听TA的需求",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以聊，但希望问题具体一点",
+                            "score":  8
+                        },
+                        {
+                            "text":  "会有点压力，倾向先观察一阵",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得谈太多会让关系变复杂",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFP_03",
+        "type":  "ISFP",
+        "dimension":  "lifestyle",
+        "question":  "ISFP伴侣临时提出周末一起尝试新的安排，因为TA重视温柔尊重和自由表达，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意尝试，并享受共同体验",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以，但希望保留一点个人计划",
+                            "score":  8
+                        },
+                        {
+                            "text":  "需要提前确认细节才安心",
+                            "score":  6
+                        },
+                        {
+                            "text":  "更希望维持原计划，不太想变动",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFP_04",
+        "type":  "ISFP",
+        "dimension":  "values",
+        "question":  "如果ISFP伴侣谈到未来，希望你们能尊重感受并共享美好体验，你会？",
+        "options":  [
+                        {
+                            "text":  "认真回应，并一起把愿景落到行动",
+                            "score":  10
+                        },
+                        {
+                            "text":  "认可方向，但会先看现实条件",
+                            "score":  8
+                        },
+                        {
+                            "text":  "愿意听，但暂时不想承诺太多",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得未来规划没必要谈得太早",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFP_05",
+        "type":  "ISFP",
+        "dimension":  "conflict",
+        "question":  "你和ISFP伴侣因为被强迫改变发生争执，你通常会？",
+        "options":  [
+                        {
+                            "text":  "先降温，再明确说出感受和边界",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽量讲道理，寻找可执行方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "先沉默一下，等气氛缓和再说",
+                            "score":  5
+                        },
+                        {
+                            "text":  "直接结束讨论，避免继续冲突",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFP_06",
+        "type":  "ISFP",
+        "dimension":  "emotion",
+        "question":  "ISFP伴侣兴奋地分享一个对TA很重要的想法，你会？",
+        "options":  [
+                        {
+                            "text":  "积极回应，并问TA想怎么实现",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达支持，同时补充现实提醒",
+                            "score":  8
+                        },
+                        {
+                            "text":  "礼貌听完，但不太会表现热情",
+                            "score":  5
+                        },
+                        {
+                            "text":  "马上指出风险，避免TA想太多",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFP_07",
+        "type":  "ISFP",
+        "dimension":  "communication",
+        "question":  "ISFP伴侣希望你更主动表达喜欢和不满，你觉得？",
+        "options":  [
+                        {
+                            "text":  "可以，我愿意把感受说得更清楚",
+                            "score":  10
+                        },
+                        {
+                            "text":  "我会努力，但需要一点练习",
+                            "score":  8
+                        },
+                        {
+                            "text":  "我更习惯用行动表达",
+                            "score":  6
+                        },
+                        {
+                            "text":  "亲密关系不应该要求这么多表达",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFP_08",
+        "type":  "ISFP",
+        "dimension":  "lifestyle",
+        "question":  "面对ISFP伴侣需要的温柔尊重和自由表达，你能接受的关系节奏是？",
+        "options":  [
+                        {
+                            "text":  "亲密和自由都重要，可以灵活协调",
+                            "score":  10
+                        },
+                        {
+                            "text":  "大体接受，但需要固定的个人时间",
+                            "score":  8
+                        },
+                        {
+                            "text":  "希望TA配合我的稳定节奏",
+                            "score":  5
+                        },
+                        {
+                            "text":  "如果节奏差异大，我会很难适应",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFP_09",
+        "type":  "ISFP",
+        "dimension":  "values",
+        "question":  "ISFP伴侣做决定时很看重尊重感受并共享美好体验，而你有不同意见，你会？",
+        "options":  [
+                        {
+                            "text":  "先理解TA真正重视什么，再说我的理由",
+                            "score":  10
+                        },
+                        {
+                            "text":  "比较利弊，争取找到折中方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "看谁的方案更现实就听谁的",
+                            "score":  6
+                        },
+                        {
+                            "text":  "坚持自己的判断，不想反复讨论",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFP_10",
+        "type":  "ISFP",
+        "dimension":  "conflict",
+        "question":  "ISFP伴侣在冲突后希望复盘关系模式，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意复盘，并确认下次如何做得更好",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以简短复盘，重点放在解决问题",
+                            "score":  8
+                        },
+                        {
+                            "text":  "担心越聊越累，希望点到为止",
+                            "score":  5
+                        },
+                        {
+                            "text":  "过去的事不想再提",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFP_11",
+        "type":  "ISFP",
+        "dimension":  "emotion",
+        "question":  "如果ISFP伴侣需要你在重要时刻站在TA身边，你会？",
+        "options":  [
+                        {
+                            "text":  "主动出现，给TA明确支持",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽力安排时间，并说明我能做什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "如果不影响我的安排就可以",
+                            "score":  5
+                        },
+                        {
+                            "text":  "我更倾向让TA自己处理",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFP_12",
+        "type":  "ISFP",
+        "dimension":  "communication",
+        "question":  "当ISFP伴侣说“我需要你更理解我的关系需求”时，你会？",
+        "options":  [
+                        {
+                            "text":  "请TA具体说出需求，并认真调整",
+                            "score":  10
+                        },
+                        {
+                            "text":  "愿意听，也会说明我的限制",
+                            "score":  8
+                        },
+                        {
+                            "text":  "觉得自己已经做得差不多了",
+                            "score":  5
+                        },
+                        {
+                            "text":  "认为TA对关系要求太高",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFJ_01",
+        "type":  "ISFJ",
+        "dimension":  "emotion",
+        "question":  "当ISFJ伴侣因为付出被忽略而情绪低落时，你会？",
+        "options":  [
+                        {
+                            "text":  "先靠近陪伴，确认TA现在最需要什么",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达关心，再一起梳理发生了什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "给TA一点时间，等TA主动开口",
+                            "score":  6
+                        },
+                        {
+                            "text":  "觉得情绪会过去，不需要特别处理",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFJ_02",
+        "type":  "ISFJ",
+        "dimension":  "communication",
+        "question":  "ISFJ伴侣想和你认真聊一次关系期待，你的反应是？",
+        "options":  [
+                        {
+                            "text":  "愿意坦诚表达，也认真听TA的需求",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以聊，但希望问题具体一点",
+                            "score":  8
+                        },
+                        {
+                            "text":  "会有点压力，倾向先观察一阵",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得谈太多会让关系变复杂",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFJ_03",
+        "type":  "ISFJ",
+        "dimension":  "lifestyle",
+        "question":  "ISFJ伴侣临时提出周末一起尝试新的安排，因为TA重视稳定陪伴和细节回应，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意尝试，并享受共同体验",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以，但希望保留一点个人计划",
+                            "score":  8
+                        },
+                        {
+                            "text":  "需要提前确认细节才安心",
+                            "score":  6
+                        },
+                        {
+                            "text":  "更希望维持原计划，不太想变动",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFJ_04",
+        "type":  "ISFJ",
+        "dimension":  "values",
+        "question":  "如果ISFJ伴侣谈到未来，希望你们能用具体行动建立安全感，你会？",
+        "options":  [
+                        {
+                            "text":  "认真回应，并一起把愿景落到行动",
+                            "score":  10
+                        },
+                        {
+                            "text":  "认可方向，但会先看现实条件",
+                            "score":  8
+                        },
+                        {
+                            "text":  "愿意听，但暂时不想承诺太多",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得未来规划没必要谈得太早",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFJ_05",
+        "type":  "ISFJ",
+        "dimension":  "conflict",
+        "question":  "你和ISFJ伴侣因为付出被忽略发生争执，你通常会？",
+        "options":  [
+                        {
+                            "text":  "先降温，再明确说出感受和边界",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽量讲道理，寻找可执行方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "先沉默一下，等气氛缓和再说",
+                            "score":  5
+                        },
+                        {
+                            "text":  "直接结束讨论，避免继续冲突",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFJ_06",
+        "type":  "ISFJ",
+        "dimension":  "emotion",
+        "question":  "ISFJ伴侣兴奋地分享一个对TA很重要的想法，你会？",
+        "options":  [
+                        {
+                            "text":  "积极回应，并问TA想怎么实现",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达支持，同时补充现实提醒",
+                            "score":  8
+                        },
+                        {
+                            "text":  "礼貌听完，但不太会表现热情",
+                            "score":  5
+                        },
+                        {
+                            "text":  "马上指出风险，避免TA想太多",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFJ_07",
+        "type":  "ISFJ",
+        "dimension":  "communication",
+        "question":  "ISFJ伴侣希望你更主动表达喜欢和不满，你觉得？",
+        "options":  [
+                        {
+                            "text":  "可以，我愿意把感受说得更清楚",
+                            "score":  10
+                        },
+                        {
+                            "text":  "我会努力，但需要一点练习",
+                            "score":  8
+                        },
+                        {
+                            "text":  "我更习惯用行动表达",
+                            "score":  6
+                        },
+                        {
+                            "text":  "亲密关系不应该要求这么多表达",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFJ_08",
+        "type":  "ISFJ",
+        "dimension":  "lifestyle",
+        "question":  "面对ISFJ伴侣需要的稳定陪伴和细节回应，你能接受的关系节奏是？",
+        "options":  [
+                        {
+                            "text":  "亲密和自由都重要，可以灵活协调",
+                            "score":  10
+                        },
+                        {
+                            "text":  "大体接受，但需要固定的个人时间",
+                            "score":  8
+                        },
+                        {
+                            "text":  "希望TA配合我的稳定节奏",
+                            "score":  5
+                        },
+                        {
+                            "text":  "如果节奏差异大，我会很难适应",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFJ_09",
+        "type":  "ISFJ",
+        "dimension":  "values",
+        "question":  "ISFJ伴侣做决定时很看重用具体行动建立安全感，而你有不同意见，你会？",
+        "options":  [
+                        {
+                            "text":  "先理解TA真正重视什么，再说我的理由",
+                            "score":  10
+                        },
+                        {
+                            "text":  "比较利弊，争取找到折中方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "看谁的方案更现实就听谁的",
+                            "score":  6
+                        },
+                        {
+                            "text":  "坚持自己的判断，不想反复讨论",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFJ_10",
+        "type":  "ISFJ",
+        "dimension":  "conflict",
+        "question":  "ISFJ伴侣在冲突后希望复盘关系模式，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意复盘，并确认下次如何做得更好",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以简短复盘，重点放在解决问题",
+                            "score":  8
+                        },
+                        {
+                            "text":  "担心越聊越累，希望点到为止",
+                            "score":  5
+                        },
+                        {
+                            "text":  "过去的事不想再提",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFJ_11",
+        "type":  "ISFJ",
+        "dimension":  "emotion",
+        "question":  "如果ISFJ伴侣需要你在重要时刻站在TA身边，你会？",
+        "options":  [
+                        {
+                            "text":  "主动出现，给TA明确支持",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽力安排时间，并说明我能做什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "如果不影响我的安排就可以",
+                            "score":  5
+                        },
+                        {
+                            "text":  "我更倾向让TA自己处理",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISFJ_12",
+        "type":  "ISFJ",
+        "dimension":  "communication",
+        "question":  "当ISFJ伴侣说“我需要你更理解我的关系需求”时，你会？",
+        "options":  [
+                        {
+                            "text":  "请TA具体说出需求，并认真调整",
+                            "score":  10
+                        },
+                        {
+                            "text":  "愿意听，也会说明我的限制",
+                            "score":  8
+                        },
+                        {
+                            "text":  "觉得自己已经做得差不多了",
+                            "score":  5
+                        },
+                        {
+                            "text":  "认为TA对关系要求太高",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTP_01",
+        "type":  "ISTP",
+        "dimension":  "emotion",
+        "question":  "当ISTP伴侣因为情绪拉扯或过度追问而情绪低落时，你会？",
+        "options":  [
+                        {
+                            "text":  "先靠近陪伴，确认TA现在最需要什么",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达关心，再一起梳理发生了什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "给TA一点时间，等TA主动开口",
+                            "score":  6
+                        },
+                        {
+                            "text":  "觉得情绪会过去，不需要特别处理",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTP_02",
+        "type":  "ISTP",
+        "dimension":  "communication",
+        "question":  "ISTP伴侣想和你认真聊一次关系期待，你的反应是？",
+        "options":  [
+                        {
+                            "text":  "愿意坦诚表达，也认真听TA的需求",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以聊，但希望问题具体一点",
+                            "score":  8
+                        },
+                        {
+                            "text":  "会有点压力，倾向先观察一阵",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得谈太多会让关系变复杂",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTP_03",
+        "type":  "ISTP",
+        "dimension":  "lifestyle",
+        "question":  "ISTP伴侣临时提出周末一起尝试新的安排，因为TA重视私人空间和简单直接，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意尝试，并享受共同体验",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以，但希望保留一点个人计划",
+                            "score":  8
+                        },
+                        {
+                            "text":  "需要提前确认细节才安心",
+                            "score":  6
+                        },
+                        {
+                            "text":  "更希望维持原计划，不太想变动",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTP_04",
+        "type":  "ISTP",
+        "dimension":  "values",
+        "question":  "如果ISTP伴侣谈到未来，希望你们能保持自主同时可靠支持，你会？",
+        "options":  [
+                        {
+                            "text":  "认真回应，并一起把愿景落到行动",
+                            "score":  10
+                        },
+                        {
+                            "text":  "认可方向，但会先看现实条件",
+                            "score":  8
+                        },
+                        {
+                            "text":  "愿意听，但暂时不想承诺太多",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得未来规划没必要谈得太早",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTP_05",
+        "type":  "ISTP",
+        "dimension":  "conflict",
+        "question":  "你和ISTP伴侣因为情绪拉扯或过度追问发生争执，你通常会？",
+        "options":  [
+                        {
+                            "text":  "先降温，再明确说出感受和边界",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽量讲道理，寻找可执行方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "先沉默一下，等气氛缓和再说",
+                            "score":  5
+                        },
+                        {
+                            "text":  "直接结束讨论，避免继续冲突",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTP_06",
+        "type":  "ISTP",
+        "dimension":  "emotion",
+        "question":  "ISTP伴侣兴奋地分享一个对TA很重要的想法，你会？",
+        "options":  [
+                        {
+                            "text":  "积极回应，并问TA想怎么实现",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达支持，同时补充现实提醒",
+                            "score":  8
+                        },
+                        {
+                            "text":  "礼貌听完，但不太会表现热情",
+                            "score":  5
+                        },
+                        {
+                            "text":  "马上指出风险，避免TA想太多",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTP_07",
+        "type":  "ISTP",
+        "dimension":  "communication",
+        "question":  "ISTP伴侣希望你更主动表达喜欢和不满，你觉得？",
+        "options":  [
+                        {
+                            "text":  "可以，我愿意把感受说得更清楚",
+                            "score":  10
+                        },
+                        {
+                            "text":  "我会努力，但需要一点练习",
+                            "score":  8
+                        },
+                        {
+                            "text":  "我更习惯用行动表达",
+                            "score":  6
+                        },
+                        {
+                            "text":  "亲密关系不应该要求这么多表达",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTP_08",
+        "type":  "ISTP",
+        "dimension":  "lifestyle",
+        "question":  "面对ISTP伴侣需要的私人空间和简单直接，你能接受的关系节奏是？",
+        "options":  [
+                        {
+                            "text":  "亲密和自由都重要，可以灵活协调",
+                            "score":  10
+                        },
+                        {
+                            "text":  "大体接受，但需要固定的个人时间",
+                            "score":  8
+                        },
+                        {
+                            "text":  "希望TA配合我的稳定节奏",
+                            "score":  5
+                        },
+                        {
+                            "text":  "如果节奏差异大，我会很难适应",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTP_09",
+        "type":  "ISTP",
+        "dimension":  "values",
+        "question":  "ISTP伴侣做决定时很看重保持自主同时可靠支持，而你有不同意见，你会？",
+        "options":  [
+                        {
+                            "text":  "先理解TA真正重视什么，再说我的理由",
+                            "score":  10
+                        },
+                        {
+                            "text":  "比较利弊，争取找到折中方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "看谁的方案更现实就听谁的",
+                            "score":  6
+                        },
+                        {
+                            "text":  "坚持自己的判断，不想反复讨论",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTP_10",
+        "type":  "ISTP",
+        "dimension":  "conflict",
+        "question":  "ISTP伴侣在冲突后希望复盘关系模式，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意复盘，并确认下次如何做得更好",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以简短复盘，重点放在解决问题",
+                            "score":  8
+                        },
+                        {
+                            "text":  "担心越聊越累，希望点到为止",
+                            "score":  5
+                        },
+                        {
+                            "text":  "过去的事不想再提",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTP_11",
+        "type":  "ISTP",
+        "dimension":  "emotion",
+        "question":  "如果ISTP伴侣需要你在重要时刻站在TA身边，你会？",
+        "options":  [
+                        {
+                            "text":  "主动出现，给TA明确支持",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽力安排时间，并说明我能做什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "如果不影响我的安排就可以",
+                            "score":  5
+                        },
+                        {
+                            "text":  "我更倾向让TA自己处理",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTP_12",
+        "type":  "ISTP",
+        "dimension":  "communication",
+        "question":  "当ISTP伴侣说“我需要你更理解我的关系需求”时，你会？",
+        "options":  [
+                        {
+                            "text":  "请TA具体说出需求，并认真调整",
+                            "score":  10
+                        },
+                        {
+                            "text":  "愿意听，也会说明我的限制",
+                            "score":  8
+                        },
+                        {
+                            "text":  "觉得自己已经做得差不多了",
+                            "score":  5
+                        },
+                        {
+                            "text":  "认为TA对关系要求太高",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTJ_01",
+        "type":  "ISTJ",
+        "dimension":  "emotion",
+        "question":  "当ISTJ伴侣因为反复变卦或不负责任而情绪低落时，你会？",
+        "options":  [
+                        {
+                            "text":  "先靠近陪伴，确认TA现在最需要什么",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达关心，再一起梳理发生了什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "给TA一点时间，等TA主动开口",
+                            "score":  6
+                        },
+                        {
+                            "text":  "觉得情绪会过去，不需要特别处理",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTJ_02",
+        "type":  "ISTJ",
+        "dimension":  "communication",
+        "question":  "ISTJ伴侣想和你认真聊一次关系期待，你的反应是？",
+        "options":  [
+                        {
+                            "text":  "愿意坦诚表达，也认真听TA的需求",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以聊，但希望问题具体一点",
+                            "score":  8
+                        },
+                        {
+                            "text":  "会有点压力，倾向先观察一阵",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得谈太多会让关系变复杂",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTJ_03",
+        "type":  "ISTJ",
+        "dimension":  "lifestyle",
+        "question":  "ISTJ伴侣临时提出周末一起尝试新的安排，因为TA重视长期稳定和信守承诺，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意尝试，并享受共同体验",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以，但希望保留一点个人计划",
+                            "score":  8
+                        },
+                        {
+                            "text":  "需要提前确认细节才安心",
+                            "score":  6
+                        },
+                        {
+                            "text":  "更希望维持原计划，不太想变动",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTJ_04",
+        "type":  "ISTJ",
+        "dimension":  "values",
+        "question":  "如果ISTJ伴侣谈到未来，希望你们能稳定推进现实生活，你会？",
+        "options":  [
+                        {
+                            "text":  "认真回应，并一起把愿景落到行动",
+                            "score":  10
+                        },
+                        {
+                            "text":  "认可方向，但会先看现实条件",
+                            "score":  8
+                        },
+                        {
+                            "text":  "愿意听，但暂时不想承诺太多",
+                            "score":  5
+                        },
+                        {
+                            "text":  "觉得未来规划没必要谈得太早",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTJ_05",
+        "type":  "ISTJ",
+        "dimension":  "conflict",
+        "question":  "你和ISTJ伴侣因为反复变卦或不负责任发生争执，你通常会？",
+        "options":  [
+                        {
+                            "text":  "先降温，再明确说出感受和边界",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽量讲道理，寻找可执行方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "先沉默一下，等气氛缓和再说",
+                            "score":  5
+                        },
+                        {
+                            "text":  "直接结束讨论，避免继续冲突",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTJ_06",
+        "type":  "ISTJ",
+        "dimension":  "emotion",
+        "question":  "ISTJ伴侣兴奋地分享一个对TA很重要的想法，你会？",
+        "options":  [
+                        {
+                            "text":  "积极回应，并问TA想怎么实现",
+                            "score":  10
+                        },
+                        {
+                            "text":  "表达支持，同时补充现实提醒",
+                            "score":  8
+                        },
+                        {
+                            "text":  "礼貌听完，但不太会表现热情",
+                            "score":  5
+                        },
+                        {
+                            "text":  "马上指出风险，避免TA想太多",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTJ_07",
+        "type":  "ISTJ",
+        "dimension":  "communication",
+        "question":  "ISTJ伴侣希望你更主动表达喜欢和不满，你觉得？",
+        "options":  [
+                        {
+                            "text":  "可以，我愿意把感受说得更清楚",
+                            "score":  10
+                        },
+                        {
+                            "text":  "我会努力，但需要一点练习",
+                            "score":  8
+                        },
+                        {
+                            "text":  "我更习惯用行动表达",
+                            "score":  6
+                        },
+                        {
+                            "text":  "亲密关系不应该要求这么多表达",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTJ_08",
+        "type":  "ISTJ",
+        "dimension":  "lifestyle",
+        "question":  "面对ISTJ伴侣需要的长期稳定和信守承诺，你能接受的关系节奏是？",
+        "options":  [
+                        {
+                            "text":  "亲密和自由都重要，可以灵活协调",
+                            "score":  10
+                        },
+                        {
+                            "text":  "大体接受，但需要固定的个人时间",
+                            "score":  8
+                        },
+                        {
+                            "text":  "希望TA配合我的稳定节奏",
+                            "score":  5
+                        },
+                        {
+                            "text":  "如果节奏差异大，我会很难适应",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTJ_09",
+        "type":  "ISTJ",
+        "dimension":  "values",
+        "question":  "ISTJ伴侣做决定时很看重稳定推进现实生活，而你有不同意见，你会？",
+        "options":  [
+                        {
+                            "text":  "先理解TA真正重视什么，再说我的理由",
+                            "score":  10
+                        },
+                        {
+                            "text":  "比较利弊，争取找到折中方案",
+                            "score":  8
+                        },
+                        {
+                            "text":  "看谁的方案更现实就听谁的",
+                            "score":  6
+                        },
+                        {
+                            "text":  "坚持自己的判断，不想反复讨论",
+                            "score":  3
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTJ_10",
+        "type":  "ISTJ",
+        "dimension":  "conflict",
+        "question":  "ISTJ伴侣在冲突后希望复盘关系模式，你会？",
+        "options":  [
+                        {
+                            "text":  "愿意复盘，并确认下次如何做得更好",
+                            "score":  10
+                        },
+                        {
+                            "text":  "可以简短复盘，重点放在解决问题",
+                            "score":  8
+                        },
+                        {
+                            "text":  "担心越聊越累，希望点到为止",
+                            "score":  5
+                        },
+                        {
+                            "text":  "过去的事不想再提",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTJ_11",
+        "type":  "ISTJ",
+        "dimension":  "emotion",
+        "question":  "如果ISTJ伴侣需要你在重要时刻站在TA身边，你会？",
+        "options":  [
+                        {
+                            "text":  "主动出现，给TA明确支持",
+                            "score":  10
+                        },
+                        {
+                            "text":  "尽力安排时间，并说明我能做什么",
+                            "score":  8
+                        },
+                        {
+                            "text":  "如果不影响我的安排就可以",
+                            "score":  5
+                        },
+                        {
+                            "text":  "我更倾向让TA自己处理",
+                            "score":  2
+                        }
+                    ]
+    },
+    {
+        "id":  "ISTJ_12",
+        "type":  "ISTJ",
+        "dimension":  "communication",
+        "question":  "当ISTJ伴侣说“我需要你更理解我的关系需求”时，你会？",
+        "options":  [
+                        {
+                            "text":  "请TA具体说出需求，并认真调整",
+                            "score":  10
+                        },
+                        {
+                            "text":  "愿意听，也会说明我的限制",
+                            "score":  8
+                        },
+                        {
+                            "text":  "觉得自己已经做得差不多了",
+                            "score":  5
+                        },
+                        {
+                            "text":  "认为TA对关系要求太高",
+                            "score":  2
+                        }
+                    ]
+    }
+]
