@@ -20,8 +20,6 @@
 - React Router
 - Recharts
 - Lucide React
-- Node.js
-- Express
 - JSON 数据驱动
 
 ## 本地运行
@@ -34,8 +32,7 @@ npm run dev
 
 默认访问：
 
-- 前端：http://localhost:5173
-- API：http://localhost:4174
+- http://localhost:5173
 
 ## 项目结构
 
@@ -132,8 +129,7 @@ npm run build
 dist
 ```
 
-6. 如果只部署前端，本项目已经通过本地 JSON 驱动运行，不依赖线上 API。
-7. 如果需要部署 Express API，可将 API 迁移到 Vercel Serverless Functions，或单独部署到 Render、Railway、Fly.io。
+6. 本项目是纯 Vite 静态网站，所有题库和人格数据都由 React 本地读取 JSON，不依赖 Express 或线上 API。
 
 ## 后续扩展建议
 
