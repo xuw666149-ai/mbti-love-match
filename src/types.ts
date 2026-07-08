@@ -41,6 +41,7 @@ export interface ScoreResult {
 
 export interface RelationshipAnalysis {
   relationshipType: string;
+  dimensionInsights: Record<Dimension, string>;
   strengths: string[];
   weaknesses: string[];
   advice: string[];

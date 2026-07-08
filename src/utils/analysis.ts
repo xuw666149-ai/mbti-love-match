@@ -1,4 +1,4 @@
-import type { Personality, RelationshipAnalysis, ScoreResult } from '../types';
+import type { Dimension, Personality, RelationshipAnalysis, ScoreResult } from '../types';
 
 const levelTone = {
   perfect: '深度共鸣型关系',
@@ -13,6 +13,37 @@ const lowDimensionAdvice = {
   lifestyle: '提前协商独处、社交和计划变动的边界。',
   values: '把长期目标拆成可讨论的现实选择，确认彼此真正重视什么。',
   conflict: '冲突时暂停升级，约定复盘时间和表达方式。'
+};
+
+const dimensionNames: Record<Dimension, string> = {
+  emotion: '情绪回应',
+  communication: '沟通方式',
+  lifestyle: '生活节奏',
+  values: '价值观',
+  conflict: '冲突处理'
+};
+
+const scoreTone = (score: number) => {
+  if (score >= 85) return '高度契合';
+  if (score >= 70) return '稳定适配';
+  if (score >= 55) return '需要磨合';
+  return '明显挑战';
+};
+
+const dimensionAction: Record<Dimension, string> = {
+  emotion: '建议多用具体语言回应TA的感受，让对方知道自己被看见。',
+  communication: '建议把期待说清楚，少用冷处理或反复试探。',
+  lifestyle: '建议提前协商计划变化、社交频率和个人空间。',
+  values: '建议定期讨论长期选择，确认你们对关系方向的理解一致。',
+  conflict: '建议争执后主动复盘，把问题从情绪对抗拉回共同解决。'
+};
+
+const dimensionContext: Record<Dimension, (personality: Personality) => string> = {
+  emotion: (personality) => `${personality.type}在亲密关系里需要${personality.loveNeeds[0]}，这决定了TA是否愿意持续敞开自己。`,
+  communication: (personality) => `${personality.name}更适合清楚、真诚、不过度拉扯的沟通方式。`,
+  lifestyle: (personality) => `生活节奏上，${personality.type}会在${personality.loveNeeds[1]}被尊重时更稳定地投入关系。`,
+  values: (personality) => `价值层面，TA会观察你是否愿意理解${personality.loveNeeds[2]}，而不是只停留在短期吸引。`,
+  conflict: (personality) => `冲突中，${personality.conflicts[0]}容易触发TA的防御，需要更温和的修复方式。`
 };
 
 export function buildRelationshipAnalysis(personality: Personality, result: ScoreResult): RelationshipAnalysis {
@@ -47,6 +78,14 @@ export function buildRelationshipAnalysis(personality: Personality, result: Scor
 
   return {
     relationshipType: levelTone[result.level],
+    dimensionInsights: Object.entries(scores).reduce(
+      (acc, [dimension, score]) => {
+        const key = dimension as Dimension;
+        acc[key] = `${dimensionNames[key]}：${scoreTone(score)}。${dimensionContext[key](personality)}${dimensionAction[key]}`;
+        return acc;
+      },
+      {} as Record<Dimension, string>
+    ),
     strengths,
     weaknesses,
     advice
